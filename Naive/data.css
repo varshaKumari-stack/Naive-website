@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+.box .one {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  gap: 10rem;
+}
+.icon {
+  display: flex;
+}
+.icon::after {
+  content: "";
+  width: 10%;
+  position: absolute;
+  border: 1px solid red;
+  top: 6rem;
+  rotate: 90deg;
+  left: 16rem;
+  height: 1rem;
+
+  background: linear-gradient(to left, #f3f4f5 72%, #82b0ef 17%);
+  border-radius: 4rem;
+}

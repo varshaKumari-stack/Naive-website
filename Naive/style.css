@@ -1,0 +1,639 @@
+@font-face {
+  font-family: nav;
+  src: url("./font//BC_Novatica_CYR_Regular.otf");
+}
+@font-face {
+  font-family: para;
+  src: url("./font//Jungle\ Adventure.otf");
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background: hsl(0, 0%, 90%);
+}
+main {
+  width: 100%;
+  height: 100%;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-top: 1.5rem;
+  font-family: nav;
+  font-weight: 100;
+  font-size: 1rem;
+}
+nav .p1 img {
+  height: 2rem;
+  width: 2rem;
+  border-radius: 4px;
+}
+nav .p1 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+nav .p1 h1 {
+  font-weight: 600;
+}
+
+nav .p2 a {
+  color: #000000a8;
+  margin-left: 4rem;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+nav .p3 button {
+  padding: 1rem 1.5rem;
+  border-radius: 3rem;
+  border: 3px solid hsl(211, 89%, 46%);
+  color: hsl(211, 89%, 46%);
+  font-weight: 600;
+  font-size: 1rem;
+  margin-left: 1rem;
+}
+nav .p3 button:nth-child(2) {
+  background-color: hsl(217.41deg 97.63% 49.61%);
+  border: none;
+  color: #fff;
+}
+.part1 {
+  margin: 3rem;
+  display: grid;
+  grid-template-columns: 30% 70%;
+  place-items: center;
+  background-color: rgba(207, 197, 197, 0.233);
+  font-family: nav;
+}
+.part1 .left h1 {
+  font-weight: 700;
+  -webkit-text-stroke: 1px rgb(244, 116, 73);
+}
+
+.part1 .right p {
+  font-size: 1.3rem;
+  font-weight: 100;
+  margin-top: 1.5rem;
+  color: #7f7f7a;
+}
+.part1 .right .btn {
+  padding: 1.5rem;
+}
+.part1 .right .btn button {
+  padding: 1rem 1.5rem;
+  border-radius: 3rem;
+  border: 3px solid hsl(211, 89%, 46%);
+  color: hsl(211, 89%, 46%);
+  font-weight: 600;
+  font-size: 1.4rem;
+  margin-left: 1.5rem;
+}
+.part1 .right .btn button:nth-child(1) {
+  background-color: hsl(217.41deg 97.63% 49.61%);
+  border: none;
+  color: #fff;
+}
+
+.part1 .right .btn button i {
+  margin-left: 0.5rem;
+  font-weight: 100;
+  font-size: 1.6rem;
+}
+
+.part2 {
+  margin: 3rem;
+}
+.part2 img {
+  object-position: center;
+  width: 100%;
+  border-radius: 3rem;
+}
+
+.part3 {
+  display: grid;
+  grid-template-columns: repeat(4, 25%);
+  place-items: center;
+}
+
+.part3 h2 {
+  text-align: center;
+  font-size: 4rem;
+  font-family: nav;
+  font-weight: 100;
+}
+
+.part3 p {
+  margin-left: 4rem;
+  margin-top: 1rem;
+  font-family: para;
+  font-size: 3rem;
+  text-align: center;
+  color: grey;
+  font-weight: 100;
+}
+
+.part3 p:last-child {
+  line-height: 2rem;
+  margin-left: 1.3rem;
+}
+
+.part4 {
+  display: grid;
+  grid-template-columns: repeat(2, 50%);
+  margin: 3rem;
+  margin-right: 4rem;
+  background-color: #d0c9c92c;
+  border-radius: 3rem;
+}
+.sec img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 3rem;
+  overflow: hidden;
+}
+.part4 .first {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  font-family: nav;
+}
+.part4 .first h3 {
+  text-transform: uppercase;
+  padding: 1rem 1.5rem;
+  border-radius: 3rem;
+  border: 3px solid hsl(210, 2%, 25%);
+  color: hsl(180, 1%, 39%);
+  font-weight: 600;
+  font-size: 1.4rem;
+  margin-left: 5rem;
+  width: fit-content;
+}
+.part4 .first .one h4 {
+  font-size: 2.5rem;
+  margin-left: 3rem;
+}
+.part4 .first .one p {
+  font-size: 1.4rem;
+  margin: 3rem;
+  color: hsl(180, 1%, 49%);
+}
+
+.part5 {
+  display: grid;
+  grid-template-columns: repeat(2, 50%);
+  margin: 3rem;
+  margin-right: 4rem;
+  font-family: nav;
+}
+.part5 .heading {
+  margin: 3rem;
+}
+.part5 .heading h3 {
+  text-transform: uppercase;
+  padding: 1rem 1.5rem;
+  border-radius: 3rem;
+  border: 3px solid hsl(210, 2%, 25%);
+  color: hsl(180, 1%, 39%);
+  font-weight: 600;
+  font-size: 1rem;
+  margin-left: 5rem;
+  width: fit-content;
+}
+
+.part5 .para p {
+  font-size: 1.4rem;
+  margin: 6rem;
+  color: hsl(180, 1%, 49%);
+}
+.part5 .heading h4 {
+  margin-top: 2rem;
+  font-size: 2.5rem;
+  margin-left: 3rem;
+  font-weight: 500;
+}
+
+.box > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  overflow: hidden;
+  border-radius: 1.5rem;
+}
+.part6 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 3rem;
+  gap: 2rem;
+}
+.part6 .box {
+  position: relative;
+  overflow: hidden;
+}
+.box .left {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to left, transparent, #e0488c);
+  left: -100%;
+  top: 0;
+  transition: all ease 0.2s;
+  overflow: hidden;
+  position: absolute;
+  border-radius: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding: 1.5rem;
+  font-family: nav;
+}
+.box:hover .left {
+  left: 0;
+}
+
+.box .left .text h1 {
+  font-size: 1.5rem;
+  color: #fff;
+}
+.left .text h2 {
+  font-size: 1rem;
+  margin-top: 0.6rem;
+  color: #dbd6d6;
+}
+.left .text p {
+  font-size: 1.1rem;
+  margin-top: 3rem;
+  color: #f3f0f0;
+}
+
+.icon i {
+  font-size: 2rem;
+  margin-left: 2rem;
+  padding: 1rem;
+}
+.icon i:nth-child(1) {
+  color: blue;
+}
+
+.icon i:nth-child(2) {
+  color: rgb(84, 168, 223);
+}
+
+.icon i:nth-child(3) {
+  color: rgb(223, 53, 53);
+}
+
+.part7 {
+  display: grid;
+  grid-template-columns: repeat(2, 50%);
+  margin: 3rem;
+  margin-right: 4rem;
+  font-family: nav;
+}
+.part7 .heading {
+  margin: 3rem;
+}
+.part7 .heading h3 {
+  text-transform: uppercase;
+  padding: 1rem 1.5rem;
+  border-radius: 3rem;
+  border: 3px solid hsl(210, 2%, 25%);
+  color: hsl(180, 1%, 39%);
+  font-weight: 600;
+  font-size: 1rem;
+  margin-left: 5rem;
+  width: fit-content;
+}
+
+.part7 .para p {
+  font-size: 1.5rem;
+  margin: 6rem;
+  color: hsl(180, 1%, 49%);
+  text-align: center;
+}
+.part7 .heading h4 {
+  margin-top: 2rem;
+  font-size: 2.5rem;
+  margin-left: 3rem;
+  font-weight: 500;
+}
+.part8 {
+  display: grid;
+  grid-template-columns: repeat(2, 50%);
+  margin: 3rem;
+}
+.part8 .image-left img {
+  width: 100%;
+  height: 100%;
+  border-radius: 3rem;
+}
+.part8 .one {
+  display: flex;
+  justify-content: space-between;
+
+  gap: 4rem;
+  margin-left: 6rem;
+}
+.one .icon {
+  position: relative;
+}
+.one .icon .circle {
+  border-radius: 50%;
+  height: 3rem;
+  width: 3rem;
+  background: hsl(217.22deg 96.08% 50%);
+}
+.one .icon .bulb {
+  position: absolute;
+  top: 0.5rem;
+  left: -2.5rem;
+}
+.one .icon .bulb i {
+  color: #fff;
+  height: 0.1rem;
+  width: 0.1rem;
+}
+.one .twoPart {
+  font-family: nav;
+}
+.one .twoPart h1 {
+  color: hsl(217, 84%, 53%);
+}
+.one .twoPart h2,
+h3 {
+  margin-top: 1rem;
+}
+.one .twoPart h3 {
+  position: relative;
+}
+
+.one .twoPart p {
+  text-align: justify;
+  font-size: 1.1rem;
+  color: grey;
+  margin-top: 1rem;
+}
+.one .twoPart i {
+  font-size: 2rem;
+  position: absolute;
+  top: -0.2rem;
+  margin-left: 0.2rem;
+}
+.one .icon::after {
+  content: "";
+  width: 9rem;
+  position: absolute;
+  border: 1px solid rgb(154, 150, 150);
+  top: 8rem;
+  rotate: 90deg;
+  left: -3rem;
+  height: 0.2rem;
+  background: linear-gradient(
+    to left,
+    #acc6df 60%,
+    hsl(217.22deg 96.08% 50%) 40%
+  );
+  border-radius: 7rem;
+}
+.part8 .two {
+  margin-top: 3rem;
+  display: flex;
+}
+.part8 .two {
+  display: flex;
+  gap: 4rem;
+  margin-left: 6rem;
+}
+.two .icon {
+  position: relative;
+}
+.two .icon .circle {
+  border-radius: 50%;
+  height: 3rem;
+  width: 3rem;
+  background: hsl(218, 23%, 63%);
+}
+.two .icon .bulb {
+  position: absolute;
+  top: 0.5rem;
+  left: -2.5rem;
+}
+.two .icon .bulb i {
+  color: #fff;
+  height: 0.1rem;
+  width: 0.1rem;
+}
+.two .twoPart {
+  font-family: nav;
+}
+.two .twoPart h1 {
+  color: hsl(210, 2%, 65%);
+  font-size: 1.3rem;
+  letter-spacing: 0.1rem;
+}
+.two .twoPart h2 {
+  margin-top: 1rem;
+  color: hsl(240, 1%, 45%);
+  font-size: 1.5rem;
+}
+
+.part9 {
+  display: grid;
+  grid-template-columns: repeat(2, 50%);
+  gap: 5rem;
+  font-family: nav;
+}
+.part9 .rightside img {
+  border-radius: 5rem;
+}
+.part9 .leftside {
+  margin-left: 2rem;
+  font-family: nav;
+}
+.part9 .leftside .topLeft {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.part9 .leftside .topLeft .lefttop {
+  display: flex;
+  align-items: center;
+}
+.part9 .leftside .topLeft h1 {
+  font-size: 1.5rem;
+}
+
+.part9 .leftside .topRight p {
+  font-size: 1.8rem;
+  color: rgb(8, 88, 209);
+}
+.part9 .leftside .para {
+  text-transform: capitalize;
+  margin-top: 6rem;
+  font-size: 1.5rem;
+  color: rgb(34, 34, 34);
+  text-align: justify;
+}
+.part9 .last {
+  display: flex;
+  align-items: center;
+  margin-top: 4rem;
+  gap: 2rem;
+}
+.part9 .last h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.part9 .last p {
+  font-size: 1.3rem;
+  color: rgb(101, 101, 101);
+}
+.part10 {
+  display: grid;
+  grid-template-columns: repeat(2, 50%);
+  margin-top: 6rem;
+}
+.part10 .rightP img {
+  border-radius: 3rem;
+  margin-left: 4rem;
+}
+.part10 .leftP .top h3 {
+  text-transform: uppercase;
+  padding: 1rem 1.5rem;
+  border-radius: 3rem;
+  border: 3px solid hsl(210, 2%, 25%);
+  color: hsl(180, 1%, 15%);
+  font-weight: 600;
+  font-size: 1rem;
+  margin-left: 5rem;
+  width: fit-content;
+  font-family: nav;
+  letter-spacing: 0.1rem;
+}
+
+.part10 .leftP .top h4 {
+  margin-top: 1.5rem;
+  margin-left: 5rem;
+  font-size: 2rem;
+  font-family: nav;
+}
+
+.part10 .bottom {
+  margin-top: 3rem;
+  margin-left: 5rem;
+  font-family: nav;
+}
+.part10 .bottom h4 {
+  margin-top: 1rem;
+  font-size: 1.4rem;
+  color: hsl(180, 1%, 69%);
+}
+
+.part10 .bottom p {
+  margin-top: 0.5rem;
+  font-size: 1.8rem;
+}
+.part10 .bottom p i {
+  margin-left: 1rem;
+}
+.part10 .bottom p i:first-child {
+  margin-left: -0.5rem;
+}
+.footer {
+  background-color: hsl(0deg 0% 13.73%);
+  margin-top: 6rem;
+  margin: 3rem;
+  border-radius: 2rem;
+  color: #dbd6d6;
+}
+.footer .ftopPart {
+  display: grid;
+  grid-template-columns: 35% 25% 20% 20%;
+}
+.footer .ftopPart .one {
+  margin-top: 5rem;
+  margin-left: 3rem;
+}
+.footer .ftopPart .one .p1 {
+  display: flex;
+  font-family: nav;
+}
+.footer .ftopPart .one .p1 img {
+  height: 2rem;
+  width: 2rem;
+  border-radius: 4px;
+}
+.footer .ftopPart .one .p1 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.footer .ftopPart .one .p1 h1 {
+  font-weight: 600;
+}
+.footer .ftopPart .sec,
+.three,
+.four {
+  margin-top: 6rem;
+  margin-left: 3rem;
+}
+.footer .ftopPart .one h2 {
+  margin-top: 1.5rem;
+  font-size: 1.7rem;
+}
+.footer .ftopPart .osec input {
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+  border-radius: 2rem;
+  font-size: 1.2rem;
+  text-transform: capitalize;
+  background: rgb(66, 62, 62);
+  border: none;
+  color: #fafafa;
+}
+.footer .ftopPart .osec button {
+  padding: 0.8rem;
+  border-radius: 2rem;
+  font-size: 1.3rem;
+  background-color: rgb(8, 88, 209);
+  color: #fff;
+  margin-left: 1rem;
+  border: none;
+}
+.footer .fbottomPart {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4rem;
+  padding-bottom: 2rem;
+}
+
+.footer .sec p,
+.three p,
+.four p {
+  margin-top: 1rem;
+  text-transform: capitalize;
+  color: #dbd6d6;
+  font-size: 1rem;
+}
+
+.footer .sec h3,
+.three h3,
+.four h3 {
+  font-size: 1.3rem;
+  color: #dbd6d6;
+}
+.footer .fbottomPart .licon i {
+  margin-left: 1rem;
+  font-size: 1.3rem;
+}
